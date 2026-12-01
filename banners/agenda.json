@@ -1,9 +1,9 @@
 {
   "banners": [
-    {"id": "natal", "arquivo": "natal.jpg", "titulo": "Feliz Natal", "de": "2026-12-02", "ate": "2026-12-25"},
-    {"id": "ano-novo", "arquivo": "ano-novo.jpg", "titulo": "Feliz Ano Novo", "de": "2026-12-26", "ate": "2027-01-04"},
-    {"id": "matriculas-emt", "arquivo": "matriculas-emt.jpg", "titulo": "Matrículas 2027 — Ensino Médio Técnico", "de": "2026-12-02", "ate": "2027-01-31"},
-    {"id": "matriculas-subsequente", "arquivo": "matriculas-subsequente.jpg", "titulo": "Matrículas 2027 — Técnico Subsequente", "de": "2026-12-02", "ate": "2027-01-31"},
-    {"id": "boas-ferias", "arquivo": "boas-ferias.jpg", "titulo": "Boas férias", "de": "2026-12-10", "ate": "2027-02-28"}
+    {"id": "natal", "arquivo": "natal.jpg", "titulo": "Feliz Natal", "de": "2026-12-01", "ate": "2026-12-25"},
+    {"id": "ano-novo", "arquivo": "ano-novo.jpg", "titulo": "Feliz Ano Novo", "de": "2026-12-01", "ate": "2027-01-04"},
+    {"id": "matriculas-emt", "arquivo": "matriculas-emt.jpg", "titulo": "Matrículas 2027 — Ensino Médio Técnico", "de": "2026-12-01", "ate": "2027-01-31"},
+    {"id": "matriculas-subsequente", "arquivo": "matriculas-subsequente.jpg", "titulo": "Matrículas 2027 — Técnico Subsequente", "de": "2026-12-01", "ate": "2027-01-31"},
+    {"id": "boas-ferias", "arquivo": "boas-ferias.jpg", "titulo": "Boas férias", "de": "2026-12-01", "ate": "2027-02-28"}
   ]
 }
