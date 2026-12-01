@@ -1,0 +1,9 @@
+{
+  "fundos": [
+    {"id": "natal", "rotulo": "Feliz Natal", "de": "2026-12-02", "ate": "2026-12-25"},
+    {"id": "matriculas-emt", "rotulo": "Matrículas 2027 · Ensino Médio Técnico", "de": "2026-12-02", "ate": "2027-01-31"},
+    {"id": "matriculas-subsequente", "rotulo": "Matrículas 2027 · Técnico Subsequente", "de": "2026-12-02", "ate": "2027-01-31"},
+    {"id": "boas-ferias", "rotulo": "Boas férias · Voltamos em março", "de": "2026-12-10", "ate": "2027-02-28"},
+    {"id": "ano-novo", "rotulo": "Feliz Ano Novo", "de": "2026-12-26", "ate": "2027-01-04"}
+  ]
+}
